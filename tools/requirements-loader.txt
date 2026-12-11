@@ -1,2 +1,0 @@
-# No external Python packages are required by the current loader or --check.
-# Windows loading and portable PE validation use Python 3.9+ standard libraries.
